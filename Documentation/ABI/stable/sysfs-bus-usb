@@ -8,7 +8,7 @@ Description:
 		not the "USB-Persist" facility is enabled for the device.  For
 		hubs this facility is always enabled and their device
 		directories will not contain this file.
-
+dfadf
 		For more information, see Documentation/driver-api/usb/persist.rst.
 
 What:		/sys/bus/usb/devices/.../power/autosuspend
